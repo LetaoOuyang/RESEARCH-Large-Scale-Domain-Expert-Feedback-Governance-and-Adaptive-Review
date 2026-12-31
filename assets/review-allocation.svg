@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 243" role="img" aria-labelledby="name summary">
+<title id="name">How many defects reach delivery?</title>
+<desc id="summary">At the same budget and precision on a reference batch, risk-first routing leaves 320.9 expected defects and the joint allocation leaves 197.1.</desc>
+<style>
+  text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums }
+  .serif { font-family: Georgia, "Times New Roman", serif }
+  .sheet { fill: #f8f9fa }
+  .ink { fill: #33343b; color: #33343b }
+  .slate { fill: #48547c; color: #48547c }
+  .quiet { fill: #566177; color: #566177 }
+  .blue { fill: #749dd0; color: #749dd0 }
+  .soft { fill: #cfe7f8; color: #cfe7f8 }
+  .gray { fill: #aaa59f; color: #aaa59f }
+  .rail { fill: #d6deea; color: #d6deea }
+  .pale { fill: #e6edf6; color: #e6edf6 }
+  @media (prefers-color-scheme: dark) {
+    .sheet { fill: #171c26 }
+    .ink { fill: #f2f5fa; color: #f2f5fa }
+    .slate { fill: #cfe7f8; color: #cfe7f8 }
+    .quiet { fill: #b2bed2; color: #b2bed2 }
+    .blue { fill: #749dd0; color: #749dd0 }
+    .soft { fill: #48547c; color: #48547c }
+    .rail { fill: #3c465b; color: #3c465b }
+    .pale { fill: #293247; color: #293247 }
+  }
+</style>
+<rect width="776" height="243" rx="12" class="sheet"/>
+<text x="32" y="43" class="ink serif" font-size="29" font-weight="400" text-anchor="start">How many defects reach delivery?</text>
+<text x="33" y="74" class="quiet" font-size="18" font-weight="400" text-anchor="start">Expected count per 10,000 submissions   ·   Same budget and audit precision</text>
+<path d="M32 96L744 96" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<path d="M238 117L238 195" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="238" y="223" class="quiet" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M341 117L341 195" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="341" y="223" class="quiet" font-size="16" font-weight="400" text-anchor="middle">100</text>
+<path d="M444 117L444 195" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="444" y="223" class="quiet" font-size="16" font-weight="400" text-anchor="middle">200</text>
+<path d="M547 117L547 195" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="547" y="223" class="quiet" font-size="16" font-weight="400" text-anchor="middle">300</text>
+<path d="M650 117L650 195" class="rail" fill="none" stroke="currentColor" stroke-width="1"/>
+<text x="650" y="223" class="quiet" font-size="16" font-weight="400" text-anchor="middle">400</text>
+<text x="33" y="143" class="ink" font-size="19" font-weight="400" text-anchor="start">Risk-first routing</text>
+<rect x="238" y="129" width="330.53" height="16" class="blue" rx="2"/>
+<text x="743" y="144" class="ink" font-size="22" font-weight="600" text-anchor="end">320.9</text>
+<text x="33" y="194" class="ink" font-size="19" font-weight="600" text-anchor="start">Joint allocation</text>
+<rect x="238" y="180" width="203.01" height="16" class="slate" rx="2"/>
+<text x="743" y="195" class="slate" font-size="22" font-weight="600" text-anchor="end">197.1</text>
+</svg>
