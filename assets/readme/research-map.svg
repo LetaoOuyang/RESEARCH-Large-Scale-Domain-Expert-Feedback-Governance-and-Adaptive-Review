@@ -1,0 +1,365 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="536" role="img" aria-labelledby="title description">
+<title id="title">Where should the next review go?</title>
+<desc id="description">Where should the next review go? The queue showed 19.60% defects in a batch with a 7.10% defect rate. Estimate quality from randomized audits. Reversing the error ranking raised variance 199.7% over uniform sampling. Mix uniform sampling into the audit plan. A reference audit can detect a defect and also correct it. Allocate audits and repairs together. Joint allocation cut expected delivery defects from 320.9 to 197.1 against risk-first routing.</desc>
+<style>
+
+.page{fill:#f7f9fc}.ink{fill:#292f3b}.blue{fill:#48547c}.minor{fill:#516281}
+.pen{stroke:#48547c}.river{stroke:#749dd0}.wire{stroke:#92aad1}.hint{stroke:#bbcbe2}
+.mist{fill:#cfe7f8}.sea{fill:#749dd0}.mistline{fill:#dce5f1}
+.band{fill:#e7edf5}.white{fill:#fff}
+@media (prefers-color-scheme:dark){
+ .page{fill:#161d29}.ink{fill:#eff2f7}.blue{fill:#cfe7f8}.minor{fill:#b0c1d9}
+ .pen{stroke:#cfe7f8}.river{stroke:#92aad1}.wire{stroke:#647ea7}.hint{stroke:#384d70}
+ .mist{fill:#33466a}.sea{fill:#90b2de}.mistline{fill:#30435e}
+ .band{fill:#222f45}.white{fill:#151f30}
+}
+text{font-family:"Segoe UI",system-ui,sans-serif}
+.heading,.topic{font-family:Georgia,"Charter","Times New Roman",serif}
+.topic{font-weight:600}
+.caps{font-weight:650;letter-spacing:1.55px}
+.em{font-weight:600}
+.layout{display:none}
+.l0{display:inline}
+@media(min-width:298px){.l0{display:none}.l1{display:inline}}
+@media(min-width:342px){.l1{display:none}.l2{display:inline}}
+@media(min-width:412px){.l2{display:none}.l3{display:inline}}
+@media(min-width:530px){.l3{display:none}.l4{display:inline}}
+@media(min-width:690px){.l4{display:none}.l5{display:inline}}
+@media(min-width:810px){.l5{display:none}.l6{display:inline}}
+@media(min-width:968px){.l6{display:none}.l7{display:inline}}
+</style>
+<rect class="page" width="100%" height="100%"/>
+<g class="layout l0">
+<g transform="translate(16 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="40" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="16" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="18" text-anchor="start">Where should the next</text></svg>
+<svg x="16" y="75.06" width="1" height="1" overflow="visible"><text class="ink heading" font-size="18" text-anchor="start">review go?</text></svg>
+<path d="M20 88.06L20 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 104.06L42 104.06" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="104.06" r="5.5" class="sea"/><circle cx="20" cy="104.06" r="3.6" class="page"/><circle cx="20" cy="104.06" r="2" class="blue"/>
+<svg x="52" y="109.06" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Selection bias</text></svg>
+<svg x="52" y="129.42000000000002" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">The queue showed 19.60%</text></svg>
+<svg x="52" y="144.78000000000003" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">defects in a batch with a 7.10%</text></svg>
+<svg x="52" y="160.14000000000001" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">defect rate.</text></svg>
+<path d="M52 175.3h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="179.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">Estimate quality from</text></svg>
+<svg x="68" y="194.86" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">randomized audits.</text></svg>
+<path d="M20 221.373L42 221.373" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="221.373" r="5.5" class="sea"/><circle cx="20" cy="221.373" r="3.6" class="page"/><circle cx="20" cy="221.373" r="2" class="blue"/>
+<svg x="52" y="226.37333333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Uncertain rankings</text></svg>
+<svg x="52" y="246.73333333333335" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">Reversing the error ranking</text></svg>
+<svg x="52" y="262.09333333333336" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">raised variance 199.7% over</text></svg>
+<svg x="52" y="277.4533333333334" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12" text-anchor="start">uniform sampling.</text></svg>
+<path d="M52 292.613h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="296.81333333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">Mix uniform sampling into</text></svg>
+<svg x="68" y="312.17333333333335" width="1" height="1" overflow="visible"><text class="blue em" font-size="12" text-anchor="start">the audit plan.</text></svg>
+<path d="M20 338.687L42 338.687" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="338.687" r="5.5" class="sea"/><circle cx="20" cy="338.687" r="3.6" class="page"/><circle cx="20" cy="338.687" r="2" class="blue"/>
+<svg x="52" y="343.68666666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="14.75" text-anchor="start">Two jobs for one audit</text></svg>
+<svg x="52" y="365.51666666666665" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">A reference audit can detect a</text></svg>
+<svg x="52" y="382.34666666666664" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">defect and also correct it.</text></svg>
+<path d="M52 398.977h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="403.1766666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.75" text-anchor="start">Allocate audits and repairs</text></svg>
+<svg x="68" y="420.00666666666666" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.75" text-anchor="start">together.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M20 436L20 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="453" r="3" class="blue"/>
+<svg x="34" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.35" text-anchor="start">Same budget and precision</text></svg>
+<svg x="16" y="482.83" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">Joint allocation cut expected</text></svg>
+<svg x="16" y="499.65999999999997" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">delivery defects from 320.9 to 197.1</text></svg>
+<svg x="16" y="516.49" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.75" text-anchor="start">against risk-first routing.</text></svg>
+</g>
+<g class="layout l1">
+<g transform="translate(16 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="40" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="94.63%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">10,000 submissions</text></svg>
+<svg x="16" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="19" text-anchor="start">Where should the next</text></svg>
+<svg x="16" y="76.22999999999999" width="1" height="1" overflow="visible"><text class="ink heading" font-size="19" text-anchor="start">review go?</text></svg>
+<path d="M20 89.23L20 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20 105.23L42 105.23" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="105.23" r="5.5" class="sea"/><circle cx="20" cy="105.23" r="3.6" class="page"/><circle cx="20" cy="105.23" r="2" class="blue"/>
+<svg x="52" y="110.22999999999999" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Selection bias</text></svg>
+<svg x="52" y="132.786" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">The queue showed 19.60% defects in</text></svg>
+<svg x="52" y="150.342" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">a batch with a 7.10% defect rate.</text></svg>
+<path d="M52 167.698h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="171.898" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Estimate quality from</text></svg>
+<svg x="68" y="189.454" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">randomized audits.</text></svg>
+<path d="M20 222.153L42 222.153" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="222.153" r="5.5" class="sea"/><circle cx="20" cy="222.153" r="3.6" class="page"/><circle cx="20" cy="222.153" r="2" class="blue"/>
+<svg x="52" y="227.1533333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Uncertain rankings</text></svg>
+<svg x="52" y="247.5773333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.05" text-anchor="start">Reversing the error ranking raised</text></svg>
+<svg x="52" y="263.0013333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="12.05" text-anchor="start">variance 199.7% over uniform sampling.</text></svg>
+<path d="M52 278.225h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="282.4253333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.05" text-anchor="start">Mix uniform sampling into the audit</text></svg>
+<svg x="68" y="297.8493333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.05" text-anchor="start">plan.</text></svg>
+<path d="M20 339.077L42 339.077" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="339.077" r="5.5" class="sea"/><circle cx="20" cy="339.077" r="3.6" class="page"/><circle cx="20" cy="339.077" r="2" class="blue"/>
+<svg x="52" y="344.07666666666665" width="1" height="1" overflow="visible"><text class="blue topic" font-size="15.3" text-anchor="start">Two jobs for one audit</text></svg>
+<svg x="52" y="366.63266666666664" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">A reference audit can detect a defect</text></svg>
+<svg x="52" y="384.1886666666666" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">and also correct it.</text></svg>
+<path d="M52 401.545h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="68" y="405.74466666666666" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">Allocate audits and repairs</text></svg>
+<svg x="68" y="423.30066666666664" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.3" text-anchor="start">together.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M20 436L20 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="20" cy="453" r="3" class="blue"/>
+<svg x="34" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="12.9" text-anchor="start">Same budget and precision</text></svg>
+<svg x="16" y="483.556" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">Joint allocation cut expected delivery</text></svg>
+<svg x="16" y="501.11199999999997" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">defects from 320.9 to 197.1 against</text></svg>
+<svg x="16" y="518.668" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.3" text-anchor="start">risk-first routing.</text></svg>
+</g>
+<g class="layout l2">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="93.86%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">10,000 submissions</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="21" text-anchor="start">Where should the next</text></svg>
+<svg x="21" y="78.57" width="1" height="1" overflow="visible"><text class="ink heading" font-size="21" text-anchor="start">review go?</text></svg>
+<path d="M25 91.57L25 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 107.57L57 107.57" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="107.57" r="5.5" class="sea"/><circle cx="25" cy="107.57" r="3.6" class="page"/><circle cx="25" cy="107.57" r="2" class="blue"/>
+<svg x="67" y="112.57" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Selection bias</text></svg>
+<svg x="90%" y="106.57" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><circle cx="11" cy="7.5" r="2.45" class="mist"/><circle cx="11" cy="16.5" r="3" class="blue"/><circle cx="11" cy="25.5" r="2.45" class="mist"/><circle cx="11" cy="34.5" r="2.45" class="mist"/><circle cx="21" cy="7.5" r="2.45" class="mist"/><circle cx="21" cy="16.5" r="2.45" class="mist"/><circle cx="21" cy="25.5" r="2.45" class="mist"/><circle cx="21" cy="34.5" r="3" class="blue"/><circle cx="31" cy="7.5" r="2.45" class="mist"/><circle cx="31" cy="16.5" r="2.45" class="mist"/><circle cx="31" cy="25.5" r="2.45" class="mist"/><circle cx="31" cy="34.5" r="2.45" class="mist"/><circle cx="41" cy="7.5" r="3" class="blue"/><circle cx="41" cy="16.5" r="2.45" class="mist"/><circle cx="41" cy="25.5" r="3" class="blue"/><circle cx="41" cy="34.5" r="2.45" class="mist"/><circle cx="51" cy="7.5" r="2.45" class="mist"/><circle cx="51" cy="16.5" r="2.45" class="mist"/><circle cx="51" cy="25.5" r="3" class="blue"/><circle cx="51" cy="34.5" r="2.45" class="mist"/><circle cx="61" cy="7.5" r="2.45" class="mist"/><circle cx="61" cy="16.5" r="3" class="blue"/><circle cx="61" cy="25.5" r="2.45" class="mist"/><circle cx="61" cy="34.5" r="2.45" class="mist"/></g></g></svg>
+<svg x="67" y="136.314" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">The queue showed 19.60% defects in</text></svg>
+<svg x="67" y="155.058" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">a batch with a 7.10% defect rate.</text></svg>
+<path d="M67 173.602h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="177.802" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Estimate quality from randomized</text></svg>
+<svg x="83" y="196.546" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">audits.</text></svg>
+<path d="M25 223.713L57 223.713" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="223.713" r="5.5" class="sea"/><circle cx="25" cy="223.713" r="3.6" class="page"/><circle cx="25" cy="223.713" r="2" class="blue"/>
+<svg x="67" y="228.7133333333333" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Uncertain rankings</text></svg>
+<svg x="90%" y="222.7133333333333" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><rect x="10" y="29" width="4.8" height="7" rx="0.5" class="blue"/><rect x="16" y="8" width="4.8" height="28" rx="0.5" class="sea"/><rect x="24" y="22" width="4.8" height="14" rx="0.5" class="blue"/><rect x="30" y="15" width="4.8" height="21" rx="0.5" class="sea"/><rect x="38" y="15" width="4.8" height="21" rx="0.5" class="blue"/><rect x="44" y="22" width="4.8" height="14" rx="0.5" class="sea"/><rect x="52" y="8" width="4.8" height="28" rx="0.5" class="blue"/><rect x="58" y="29" width="4.8" height="7" rx="0.5" class="sea"/></g></g></svg>
+<svg x="67" y="250.92933333333332" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.45" text-anchor="start">Reversing the error ranking raised</text></svg>
+<svg x="67" y="268.1453333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="13.45" text-anchor="start">variance 199.7% over uniform sampling.</text></svg>
+<path d="M67 285.161h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="289.36133333333333" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.45" text-anchor="start">Mix uniform sampling into the audit</text></svg>
+<svg x="83" y="306.57733333333334" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.45" text-anchor="start">plan.</text></svg>
+<path d="M25 339.857L57 339.857" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="339.857" r="5.5" class="sea"/><circle cx="25" cy="339.857" r="3.6" class="page"/><circle cx="25" cy="339.857" r="2" class="blue"/>
+<svg x="67" y="344.8566666666667" width="1" height="1" overflow="visible"><text class="blue topic" font-size="16.2" text-anchor="start">Two jobs for one audit</text></svg>
+<svg x="90%" y="338.8566666666667" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.54) translate(-36 -21)"><path d="M9 5C38 5 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="5" r="3.2" class="sea"/><path d="M9 21C38 21 25 21 47 21H63" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3.2" class="blue"/><path d="M9 37C38 37 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="37" r="3.2" class="sea"/><circle cx="63" cy="21" r="6" class="blue"/><circle cx="63" cy="21" r="3" class="page"/></g></g></svg>
+<svg x="67" y="368.6006666666667" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">A reference audit can detect a defect</text></svg>
+<svg x="67" y="387.34466666666674" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">and also correct it.</text></svg>
+<path d="M67 405.889h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="410.08866666666665" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">Allocate audits and repairs</text></svg>
+<svg x="83" y="428.8326666666667" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.2" text-anchor="start">together.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M25 436L25 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="453" r="3" class="blue"/>
+<svg x="39" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="13.8" text-anchor="start">Same budget and precision</text></svg>
+<svg x="21" y="484.744" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">Joint allocation cut expected delivery defects</text></svg>
+<svg x="21" y="503.48800000000006" width="1" height="1" overflow="visible"><text class="ink normal" font-size="14.2" text-anchor="start">from 320.9 to 197.1 against risk-first routing.</text></svg>
+</g>
+<g class="layout l3">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="94.90%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">10,000 submissions</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="22" text-anchor="start">Where should the next review go?</text></svg>
+<path d="M25 67L25 437" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 83L57 83" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="83" r="5.5" class="sea"/><circle cx="25" cy="83" r="3.6" class="page"/><circle cx="25" cy="83" r="2" class="blue"/>
+<svg x="67" y="88.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Selection bias</text></svg>
+<svg x="90%" y="82.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><circle cx="11" cy="7.5" r="2.45" class="mist"/><circle cx="11" cy="16.5" r="3" class="blue"/><circle cx="11" cy="25.5" r="2.45" class="mist"/><circle cx="11" cy="34.5" r="2.45" class="mist"/><circle cx="21" cy="7.5" r="2.45" class="mist"/><circle cx="21" cy="16.5" r="2.45" class="mist"/><circle cx="21" cy="25.5" r="2.45" class="mist"/><circle cx="21" cy="34.5" r="3" class="blue"/><circle cx="31" cy="7.5" r="2.45" class="mist"/><circle cx="31" cy="16.5" r="2.45" class="mist"/><circle cx="31" cy="25.5" r="2.45" class="mist"/><circle cx="31" cy="34.5" r="2.45" class="mist"/><circle cx="41" cy="7.5" r="3" class="blue"/><circle cx="41" cy="16.5" r="2.45" class="mist"/><circle cx="41" cy="25.5" r="3" class="blue"/><circle cx="41" cy="34.5" r="2.45" class="mist"/><circle cx="51" cy="7.5" r="2.45" class="mist"/><circle cx="51" cy="16.5" r="2.45" class="mist"/><circle cx="51" cy="25.5" r="3" class="blue"/><circle cx="51" cy="34.5" r="2.45" class="mist"/><circle cx="61" cy="7.5" r="2.45" class="mist"/><circle cx="61" cy="16.5" r="3" class="blue"/><circle cx="61" cy="25.5" r="2.45" class="mist"/><circle cx="61" cy="34.5" r="2.45" class="mist"/></g></g></svg>
+<svg x="67" y="112.8" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">The queue showed 19.60% defects in a batch</text></svg>
+<svg x="67" y="132.6" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">with a 7.10% defect rate.</text></svg>
+<path d="M67 152.2h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="156.4" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="start">Estimate quality from randomized audits.</text></svg>
+<path d="M25 207.333L57 207.333" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="207.333" r="5.5" class="sea"/><circle cx="25" cy="207.333" r="3.6" class="page"/><circle cx="25" cy="207.333" r="2" class="blue"/>
+<svg x="67" y="212.33333333333331" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Uncertain rankings</text></svg>
+<svg x="90%" y="206.33333333333331" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><rect x="10" y="29" width="4.8" height="7" rx="0.5" class="blue"/><rect x="16" y="8" width="4.8" height="28" rx="0.5" class="sea"/><rect x="24" y="22" width="4.8" height="14" rx="0.5" class="blue"/><rect x="30" y="15" width="4.8" height="21" rx="0.5" class="sea"/><rect x="38" y="15" width="4.8" height="21" rx="0.5" class="blue"/><rect x="44" y="22" width="4.8" height="14" rx="0.5" class="sea"/><rect x="52" y="8" width="4.8" height="28" rx="0.5" class="blue"/><rect x="58" y="29" width="4.8" height="7" rx="0.5" class="sea"/></g></g></svg>
+<svg x="67" y="237.13333333333333" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">Reversing the error ranking raised variance</text></svg>
+<svg x="67" y="256.93333333333334" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">199.7% over uniform sampling.</text></svg>
+<path d="M67 276.533h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="280.73333333333335" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="start">Mix uniform sampling into the audit plan.</text></svg>
+<path d="M25 331.667L57 331.667" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="331.667" r="5.5" class="sea"/><circle cx="25" cy="331.667" r="3.6" class="page"/><circle cx="25" cy="331.667" r="2" class="blue"/>
+<svg x="67" y="336.66666666666663" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17" text-anchor="start">Two jobs for one audit</text></svg>
+<svg x="90%" y="330.66666666666663" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M9 5C38 5 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="5" r="3.2" class="sea"/><path d="M9 21C38 21 25 21 47 21H63" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3.2" class="blue"/><path d="M9 37C38 37 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="37" r="3.2" class="sea"/><circle cx="63" cy="21" r="6" class="blue"/><circle cx="63" cy="21" r="3" class="page"/></g></g></svg>
+<svg x="67" y="361.46666666666664" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">A reference audit can detect a defect and also</text></svg>
+<svg x="67" y="381.26666666666665" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">correct it.</text></svg>
+<path d="M67 400.867h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="405.0666666666666" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="start">Allocate audits and repairs together.</text></svg>
+<rect class="band" width="100%" y="440" height="96"/>
+<path d="M25 436L25 452" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="453" r="3" class="blue"/>
+<svg x="39" y="460.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.6" text-anchor="start">Same budget and precision</text></svg>
+<svg x="21" y="485.8" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">Joint allocation cut expected delivery defects from</text></svg>
+<svg x="21" y="505.6" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">320.9 to 197.1 against risk-first routing.</text></svg>
+</g>
+<g class="layout l4">
+<g transform="translate(21 13) scale(0.667)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="45" y="25.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="10.6" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96.04%" y="25.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="11.6" text-anchor="end">10,000 submissions</text></svg>
+<svg x="21" y="54.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="24" text-anchor="start">Where should the next review go?</text></svg>
+<path d="M25 67L25 442" fill="none" class="wire" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 83L57 83" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="83" r="5.5" class="sea"/><circle cx="25" cy="83" r="3.6" class="page"/><circle cx="25" cy="83" r="2" class="blue"/>
+<svg x="67" y="88.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Selection bias</text></svg>
+<svg x="90%" y="82.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><circle cx="11" cy="7.5" r="2.45" class="mist"/><circle cx="11" cy="16.5" r="3" class="blue"/><circle cx="11" cy="25.5" r="2.45" class="mist"/><circle cx="11" cy="34.5" r="2.45" class="mist"/><circle cx="21" cy="7.5" r="2.45" class="mist"/><circle cx="21" cy="16.5" r="2.45" class="mist"/><circle cx="21" cy="25.5" r="2.45" class="mist"/><circle cx="21" cy="34.5" r="3" class="blue"/><circle cx="31" cy="7.5" r="2.45" class="mist"/><circle cx="31" cy="16.5" r="2.45" class="mist"/><circle cx="31" cy="25.5" r="2.45" class="mist"/><circle cx="31" cy="34.5" r="2.45" class="mist"/><circle cx="41" cy="7.5" r="3" class="blue"/><circle cx="41" cy="16.5" r="2.45" class="mist"/><circle cx="41" cy="25.5" r="3" class="blue"/><circle cx="41" cy="34.5" r="2.45" class="mist"/><circle cx="51" cy="7.5" r="2.45" class="mist"/><circle cx="51" cy="16.5" r="2.45" class="mist"/><circle cx="51" cy="25.5" r="3" class="blue"/><circle cx="51" cy="34.5" r="2.45" class="mist"/><circle cx="61" cy="7.5" r="2.45" class="mist"/><circle cx="61" cy="16.5" r="3" class="blue"/><circle cx="61" cy="25.5" r="2.45" class="mist"/><circle cx="61" cy="34.5" r="2.45" class="mist"/></g></g></svg>
+<svg x="67" y="114.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">The queue showed 19.60% defects in a batch with a 7.10%</text></svg>
+<svg x="67" y="135.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">defect rate.</text></svg>
+<path d="M67 156.16h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="160.36" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Estimate quality from randomized audits.</text></svg>
+<path d="M25 209L57 209" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="209" r="5.5" class="sea"/><circle cx="25" cy="209" r="3.6" class="page"/><circle cx="25" cy="209" r="2" class="blue"/>
+<svg x="67" y="214.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Uncertain rankings</text></svg>
+<svg x="90%" y="208.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><rect x="10" y="29" width="4.8" height="7" rx="0.5" class="blue"/><rect x="16" y="8" width="4.8" height="28" rx="0.5" class="sea"/><rect x="24" y="22" width="4.8" height="14" rx="0.5" class="blue"/><rect x="30" y="15" width="4.8" height="21" rx="0.5" class="sea"/><rect x="38" y="15" width="4.8" height="21" rx="0.5" class="blue"/><rect x="44" y="22" width="4.8" height="14" rx="0.5" class="sea"/><rect x="52" y="8" width="4.8" height="28" rx="0.5" class="blue"/><rect x="58" y="29" width="4.8" height="7" rx="0.5" class="sea"/></g></g></svg>
+<svg x="67" y="240.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">Reversing the error ranking raised variance 199.7% over</text></svg>
+<svg x="67" y="261.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">uniform sampling.</text></svg>
+<path d="M67 282.16h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="286.36" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Mix uniform sampling into the audit plan.</text></svg>
+<path d="M25 335L57 335" fill="none" class="wire" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="335" r="5.5" class="sea"/><circle cx="25" cy="335" r="3.6" class="page"/><circle cx="25" cy="335" r="2" class="blue"/>
+<svg x="67" y="340.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18" text-anchor="start">Two jobs for one audit</text></svg>
+<svg x="90%" y="334.0" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(0.66) translate(-36 -21)"><path d="M9 5C38 5 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="5" r="3.2" class="sea"/><path d="M9 21C38 21 25 21 47 21H63" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3.2" class="blue"/><path d="M9 37C38 37 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="37" r="3.2" class="sea"/><circle cx="63" cy="21" r="6" class="blue"/><circle cx="63" cy="21" r="3" class="page"/></g></g></svg>
+<svg x="67" y="366.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">A reference audit can detect a defect and also correct it.</text></svg>
+<path d="M67 387.04h10m-4-4 4 4-4 4" fill="none" class="river" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<svg x="83" y="391.24" width="1" height="1" overflow="visible"><text class="blue em" font-size="16" text-anchor="start">Allocate audits and repairs together.</text></svg>
+<rect class="band" width="100%" y="445" height="91"/>
+<path d="M25 441L25 457" fill="none" class="wire" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="25" cy="458" r="3" class="blue"/>
+<svg x="39" y="465.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15.6" text-anchor="start">Same budget and precision</text></svg>
+<svg x="21" y="492.12" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">Joint allocation cut expected delivery defects from 320.9 to 197.1</text></svg>
+<svg x="21" y="513.24" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16" text-anchor="start">against risk-first routing.</text></svg>
+</g>
+<g class="layout l5">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">10,000 submissions</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="26" text-anchor="middle">Where should the next review go?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><circle cx="11" cy="7.5" r="2.45" class="mist"/><circle cx="11" cy="16.5" r="3" class="blue"/><circle cx="11" cy="25.5" r="2.45" class="mist"/><circle cx="11" cy="34.5" r="2.45" class="mist"/><circle cx="21" cy="7.5" r="2.45" class="mist"/><circle cx="21" cy="16.5" r="2.45" class="mist"/><circle cx="21" cy="25.5" r="2.45" class="mist"/><circle cx="21" cy="34.5" r="3" class="blue"/><circle cx="31" cy="7.5" r="2.45" class="mist"/><circle cx="31" cy="16.5" r="2.45" class="mist"/><circle cx="31" cy="25.5" r="2.45" class="mist"/><circle cx="31" cy="34.5" r="2.45" class="mist"/><circle cx="41" cy="7.5" r="3" class="blue"/><circle cx="41" cy="16.5" r="2.45" class="mist"/><circle cx="41" cy="25.5" r="3" class="blue"/><circle cx="41" cy="34.5" r="2.45" class="mist"/><circle cx="51" cy="7.5" r="2.45" class="mist"/><circle cx="51" cy="16.5" r="2.45" class="mist"/><circle cx="51" cy="25.5" r="3" class="blue"/><circle cx="51" cy="34.5" r="2.45" class="mist"/><circle cx="61" cy="7.5" r="2.45" class="mist"/><circle cx="61" cy="16.5" r="3" class="blue"/><circle cx="61" cy="25.5" r="2.45" class="mist"/><circle cx="61" cy="34.5" r="2.45" class="mist"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Selection bias</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">The queue showed 19.60%</text></svg>
+<svg x="16.667%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">defects in a batch with a</text></svg>
+<svg x="16.667%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">7.10% defect rate.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Estimate quality from</text></svg>
+<svg x="16.667%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">randomized audits.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><rect x="10" y="29" width="4.8" height="7" rx="0.5" class="blue"/><rect x="16" y="8" width="4.8" height="28" rx="0.5" class="sea"/><rect x="24" y="22" width="4.8" height="14" rx="0.5" class="blue"/><rect x="30" y="15" width="4.8" height="21" rx="0.5" class="sea"/><rect x="38" y="15" width="4.8" height="21" rx="0.5" class="blue"/><rect x="44" y="22" width="4.8" height="14" rx="0.5" class="sea"/><rect x="52" y="8" width="4.8" height="28" rx="0.5" class="blue"/><rect x="58" y="29" width="4.8" height="7" rx="0.5" class="sea"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="18.25" text-anchor="middle">Uncertain rankings</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">Reversing the error ranking</text></svg>
+<svg x="50%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">raised variance 199.7% over</text></svg>
+<svg x="50%" y="289.2" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">uniform sampling.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Mix uniform sampling into</text></svg>
+<svg x="50%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">the audit plan.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M9 5C38 5 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="5" r="3.2" class="sea"/><path d="M9 21C38 21 25 21 47 21H63" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3.2" class="blue"/><path d="M9 37C38 37 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="37" r="3.2" class="sea"/><circle cx="63" cy="21" r="6" class="blue"/><circle cx="63" cy="21" r="3" class="page"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="17.85" text-anchor="middle">Two jobs for one audit</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">A reference audit can detect</text></svg>
+<svg x="83.333%" y="269.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="middle">a defect and also correct it.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">Allocate audits and repairs</text></svg>
+<svg x="83.333%" y="388.5" width="1" height="1" overflow="visible"><text class="blue em" font-size="15" text-anchor="middle">together.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="494" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">Same budget and</text></svg>
+<svg x="28" y="513" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">precision</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">Joint allocation cut expected delivery defects from 320.9 to 197.1</text></svg>
+<svg x="28%" y="513.1" width="1" height="1" overflow="visible"><text class="ink normal" font-size="15" text-anchor="start">against risk-first routing.</text></svg>
+</g>
+<g class="layout l6">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">10,000 submissions</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="28" text-anchor="middle">Where should the next review go?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><circle cx="11" cy="7.5" r="2.45" class="mist"/><circle cx="11" cy="16.5" r="3" class="blue"/><circle cx="11" cy="25.5" r="2.45" class="mist"/><circle cx="11" cy="34.5" r="2.45" class="mist"/><circle cx="21" cy="7.5" r="2.45" class="mist"/><circle cx="21" cy="16.5" r="2.45" class="mist"/><circle cx="21" cy="25.5" r="2.45" class="mist"/><circle cx="21" cy="34.5" r="3" class="blue"/><circle cx="31" cy="7.5" r="2.45" class="mist"/><circle cx="31" cy="16.5" r="2.45" class="mist"/><circle cx="31" cy="25.5" r="2.45" class="mist"/><circle cx="31" cy="34.5" r="2.45" class="mist"/><circle cx="41" cy="7.5" r="3" class="blue"/><circle cx="41" cy="16.5" r="2.45" class="mist"/><circle cx="41" cy="25.5" r="3" class="blue"/><circle cx="41" cy="34.5" r="2.45" class="mist"/><circle cx="51" cy="7.5" r="2.45" class="mist"/><circle cx="51" cy="16.5" r="2.45" class="mist"/><circle cx="51" cy="25.5" r="3" class="blue"/><circle cx="51" cy="34.5" r="2.45" class="mist"/><circle cx="61" cy="7.5" r="2.45" class="mist"/><circle cx="61" cy="16.5" r="3" class="blue"/><circle cx="61" cy="25.5" r="2.45" class="mist"/><circle cx="61" cy="34.5" r="2.45" class="mist"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Selection bias</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">The queue showed 19.60%</text></svg>
+<svg x="16.667%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">defects in a batch with a 7.10%</text></svg>
+<svg x="16.667%" y="293.22" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">defect rate.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Estimate quality from</text></svg>
+<svg x="16.667%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">randomized audits.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><rect x="10" y="29" width="4.8" height="7" rx="0.5" class="blue"/><rect x="16" y="8" width="4.8" height="28" rx="0.5" class="sea"/><rect x="24" y="22" width="4.8" height="14" rx="0.5" class="blue"/><rect x="30" y="15" width="4.8" height="21" rx="0.5" class="sea"/><rect x="38" y="15" width="4.8" height="21" rx="0.5" class="blue"/><rect x="44" y="22" width="4.8" height="14" rx="0.5" class="sea"/><rect x="52" y="8" width="4.8" height="28" rx="0.5" class="blue"/><rect x="58" y="29" width="4.8" height="7" rx="0.5" class="sea"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Uncertain rankings</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">Reversing the error ranking</text></svg>
+<svg x="50%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">raised variance 199.7% over</text></svg>
+<svg x="50%" y="293.22" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">uniform sampling.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Mix uniform sampling into</text></svg>
+<svg x="50%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">the audit plan.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M9 5C38 5 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="5" r="3.2" class="sea"/><path d="M9 21C38 21 25 21 47 21H63" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3.2" class="blue"/><path d="M9 37C38 37 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="37" r="3.2" class="sea"/><circle cx="63" cy="21" r="6" class="blue"/><circle cx="63" cy="21" r="3" class="page"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="19.75" text-anchor="middle">Two jobs for one audit</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">A reference audit can detect a</text></svg>
+<svg x="83.333%" y="271.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="middle">defect and also correct it.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">Allocate audits and repairs</text></svg>
+<svg x="83.333%" y="390.45" width="1" height="1" overflow="visible"><text class="blue em" font-size="16.5" text-anchor="middle">together.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="494" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">Same budget and</text></svg>
+<svg x="28" y="513" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">precision</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="start">Joint allocation cut expected delivery defects from 320.9 to 197.1</text></svg>
+<svg x="28%" y="515.11" width="1" height="1" overflow="visible"><text class="ink normal" font-size="16.5" text-anchor="start">against risk-first routing.</text></svg>
+</g>
+<g class="layout l7">
+<g transform="translate(28 21) scale(0.75)"><path d="M7 12H9Q12 12 12 9V8Q12 5 15 5H17M12 10V16Q12 19 15 19H17M7 12A2.5 2.5 0 1 1 2 12A2.5 2.5 0 1 1 7 12M22 5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M22 19a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0" fill="none" class="pen" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/></g>
+<svg x="55" y="35.0" width="1" height="1" overflow="visible"><text class="blue caps" font-size="11.7" text-anchor="start">RESEARCH MAP</text></svg>
+<svg x="96%" y="35.0" width="1" height="1" overflow="visible"><text class="minor normal" font-size="13.5" text-anchor="end">10,000 submissions</text></svg>
+<svg x="50%" y="82.0" width="1" height="1" overflow="visible"><text class="ink heading" font-size="30" text-anchor="middle">Where should the next review go?</text></svg>
+<line x1="16.667%" y1="116" x2="83.333%" y2="116" class="wire" stroke-width="1.35"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 99L0 133" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="99" r="5.5" class="sea"/><circle cx="0" cy="99" r="3.6" class="page"/><circle cx="0" cy="99" r="2" class="blue"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="16.667%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><circle cx="11" cy="7.5" r="2.45" class="mist"/><circle cx="11" cy="16.5" r="3" class="blue"/><circle cx="11" cy="25.5" r="2.45" class="mist"/><circle cx="11" cy="34.5" r="2.45" class="mist"/><circle cx="21" cy="7.5" r="2.45" class="mist"/><circle cx="21" cy="16.5" r="2.45" class="mist"/><circle cx="21" cy="25.5" r="2.45" class="mist"/><circle cx="21" cy="34.5" r="3" class="blue"/><circle cx="31" cy="7.5" r="2.45" class="mist"/><circle cx="31" cy="16.5" r="2.45" class="mist"/><circle cx="31" cy="25.5" r="2.45" class="mist"/><circle cx="31" cy="34.5" r="2.45" class="mist"/><circle cx="41" cy="7.5" r="3" class="blue"/><circle cx="41" cy="16.5" r="2.45" class="mist"/><circle cx="41" cy="25.5" r="3" class="blue"/><circle cx="41" cy="34.5" r="2.45" class="mist"/><circle cx="51" cy="7.5" r="2.45" class="mist"/><circle cx="51" cy="16.5" r="2.45" class="mist"/><circle cx="51" cy="25.5" r="3" class="blue"/><circle cx="51" cy="34.5" r="2.45" class="mist"/><circle cx="61" cy="7.5" r="2.45" class="mist"/><circle cx="61" cy="16.5" r="3" class="blue"/><circle cx="61" cy="25.5" r="2.45" class="mist"/><circle cx="61" cy="34.5" r="2.45" class="mist"/></g></g></svg>
+<svg x="16.667%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Selection bias</text></svg>
+<svg x="16.667%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">The queue showed 19.60% defects</text></svg>
+<svg x="16.667%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">in a batch with a 7.10% defect rate.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="16.667%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Estimate quality from randomized</text></svg>
+<svg x="16.667%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">audits.</text></svg>
+<svg x="16.667%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="50%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><rect x="10" y="29" width="4.8" height="7" rx="0.5" class="blue"/><rect x="16" y="8" width="4.8" height="28" rx="0.5" class="sea"/><rect x="24" y="22" width="4.8" height="14" rx="0.5" class="blue"/><rect x="30" y="15" width="4.8" height="21" rx="0.5" class="sea"/><rect x="38" y="15" width="4.8" height="21" rx="0.5" class="blue"/><rect x="44" y="22" width="4.8" height="14" rx="0.5" class="sea"/><rect x="52" y="8" width="4.8" height="28" rx="0.5" class="blue"/><rect x="58" y="29" width="4.8" height="7" rx="0.5" class="sea"/></g></g></svg>
+<svg x="50%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Uncertain rankings</text></svg>
+<svg x="50%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">Reversing the error ranking raised</text></svg>
+<svg x="50%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">variance 199.7% over uniform</text></svg>
+<svg x="50%" y="294.56" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">sampling.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="50%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Mix uniform sampling into the</text></svg>
+<svg x="50%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">audit plan.</text></svg>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 116V132" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><circle cx="0" cy="132" r="2.2" class="sea"/></svg>
+<svg x="83.333%" y="165" width="1" height="1" overflow="visible"><g transform="translate(0 0)"><g transform="scale(1.12) translate(-36 -21)"><path d="M9 5C38 5 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="5" r="3.2" class="sea"/><path d="M9 21C38 21 25 21 47 21H63" fill="none" class="pen" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="21" r="3.2" class="blue"/><path d="M9 37C38 37 25 21 47 21H63" fill="none" class="river" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="37" r="3.2" class="sea"/><circle cx="63" cy="21" r="6" class="blue"/><circle cx="63" cy="21" r="3" class="page"/></g></g></svg>
+<svg x="83.333%" y="217.0" width="1" height="1" overflow="visible"><text class="blue topic" font-size="20.25" text-anchor="middle">Two jobs for one audit</text></svg>
+<svg x="83.333%" y="249.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">A reference audit can detect a defect</text></svg>
+<svg x="83.333%" y="271.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="middle">and also correct it.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 321v20m-5-5 5 5 5-5" fill="none" class="river" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="83.333%" y="369.0" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">Allocate audits and repairs</text></svg>
+<svg x="83.333%" y="391.1" width="1" height="1" overflow="visible"><text class="blue em" font-size="17" text-anchor="middle">together.</text></svg>
+<svg x="83.333%" y="0" width="1" height="1" overflow="visible"><path d="M0 432L0 446" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<line x1="16.667%" y1="446" x2="83.333%" y2="446" class="wire" stroke-width="1.35"/>
+<rect class="band" width="100%" y="460" height="76"/>
+<svg x="50%" y="0" width="1" height="1" overflow="visible"><path d="M0 446L0 460" fill="none" class="wire" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="460" r="5.5" class="sea"/><circle cx="0" cy="460" r="3.6" class="page"/><circle cx="0" cy="460" r="2" class="blue"/></svg>
+<svg x="28" y="494" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">Same budget and</text></svg>
+<svg x="28" y="513" width="1" height="1" overflow="visible"><text class="blue em" font-size="14.8" text-anchor="start">precision</text></svg>
+<svg x="25%" y="0" width="1" height="1" overflow="visible"><path d="M0 480L0 516" fill="none" class="wire" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<svg x="28%" y="493.0" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="start">Joint allocation cut expected delivery defects from 320.9 to 197.1 against risk-first</text></svg>
+<svg x="28%" y="515.78" width="1" height="1" overflow="visible"><text class="ink normal" font-size="17" text-anchor="start">routing.</text></svg>
+</g>
+</svg>

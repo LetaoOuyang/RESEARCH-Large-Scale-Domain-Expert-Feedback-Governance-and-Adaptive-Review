@@ -1,5 +1,7 @@
 # Reproduce the results
 
+<p><a href="../manuscript/large-scale-domain-expert-feedback-governance-and-adaptive-review.md" title="Article"><img src="../assets/readme/guide/article.svg" alt="Article" width="23%" height="42" align="top"></a><a href="../README.md#research-map" title="Research map"><img src="../assets/readme/guide/open-map.svg" alt="Research map" width="34%" height="42" align="top"></a><a href="run_all.py" title="Code"><img src="../assets/readme/guide/code.svg" alt="Code" width="19%" height="42" align="top"></a><a href="results.md" title="Results"><img src="../assets/readme/guide/results.svg" alt="Results" width="24%" height="42" align="top"></a></p>
+
 The [full report](results.md) records **158 of 158 checks passing** against the [article](../manuscript/large-scale-domain-expert-feedback-governance-and-adaptive-review.md), with 200,000 draws of the audit lottery per policy and seed `20231101`.
 
 ## Run the analysis

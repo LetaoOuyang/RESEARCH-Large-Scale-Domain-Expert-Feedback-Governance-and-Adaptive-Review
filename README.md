@@ -2,15 +2,24 @@
 
 # Large-Scale Domain Expert Feedback Governance and Adaptive Review
 
-**Letao (Theodore) Ouyang** · Researcher · Duke University × Leading Foundation Model Developer · September 2023 – September 2026
+**Letao (Theodore) Ouyang** · Researcher · Duke University × Leading Foundation Model Developer · September 2023 – September 2026
 
-[Article](manuscript/large-scale-domain-expert-feedback-governance-and-adaptive-review.md) · [PDF](paper/paper.pdf) · [Reproduce](reproduce/README.md) · [Code](reproduce/run_all.py) · [Results](reproduce/results.md)
+<p><a href="manuscript/large-scale-domain-expert-feedback-governance-and-adaptive-review.md" title="Article"><img src="assets/readme/article.svg" alt="Article" width="20%" height="48" align="top"></a><a href="paper/paper.pdf" title="PDF"><img src="assets/readme/pdf.svg" alt="PDF" width="14%" height="48" align="top"></a><a href="reproduce/README.md" title="Reproduce"><img src="assets/readme/reproduce.svg" alt="Reproduce" width="27%" height="48" align="top"></a><a href="reproduce/run_all.py" title="Code"><img src="assets/readme/code.svg" alt="Code" width="17%" height="48" align="top"></a><a href="reproduce/results.md" title="Results"><img src="assets/readme/results.svg" alt="Results" width="22%" height="48" align="top"></a></p>
 
 On a reference batch of 10,000 submissions, my joint allocation of audits and expert reviews cuts the expected number of defects at delivery by **38.6%**, from 320.9 under risk-first routing to 197.1. Both plans have a budget of 5,000 cost units and estimate the original defect rate with a standard deviation of 0.657 percentage points.
 
 The reduction ranges from **19% to 67%** across the [tested combinations](reproduce/results.md#ranges-over-the-20-envelope-summary-and-section-6) of eight inputs varied independently by up to 20% each.
 
-<p align="center"><a href="reproduce/profile_study.py"><img src="assets/review-allocation.svg" alt="At the same budget and precision on a reference batch, risk-first routing leaves 320.9 expected defects and the joint allocation leaves 197.1." width="100%"></a></p>
+<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Where should the next review go? The queue showed 19.60% defects in a batch with a 7.10% defect rate. Estimate quality from randomized audits. Reversing the error ranking raised variance 199.7% over uniform sampling. Mix uniform sampling into the audit plan. A reference audit can detect a defect and also correct it. Allocate audits and repairs together. Joint allocation cut expected delivery defects from 320.9 to 197.1 against risk-first routing." width="100%" height="536" align="top"></a></p>
+
+<details>
+<summary>Full research map · 35 steps and 35 connections</summary>
+
+<p><a href="assets/route.webp"><img src="assets/route.webp" alt="Where should the next review go? The full network links 35 steps of the argument. The accompanying research notes explain each connection." width="100%"></a></p>
+
+[Read the reasoning behind each connection](docs/research-route.md)
+
+</details>
 
 ## What the review queue measures
 
@@ -28,6 +37,8 @@ A reference audit also supplies a corrected solution. If an action leaves expect
 
 The hardest tenth of the reference batch illustrates the difference. One additional review removes 30% of defects there. A reference audit costs twice as much and corrects every audited defect. The joint plan audits that entire group and assigns the additional reviews to intermediate tasks, where one pass removes 80% of defects.
 
+<p align="center"><a href="reproduce/profile_study.py"><img src="assets/review-allocation.svg" alt="At the same budget and precision on a reference batch, risk-first routing leaves 320.9 expected defects and the joint allocation leaves 197.1." width="100%"></a></p>
+
 ## How the design took shape
 
 The [research route](docs/research-route.md) traces two findings back to the [design](docs/design-notes.md). Reversing the ranking of residual uncertainty led me to mix uniform sampling into the audit plan. Planning audits first and reviews second left 336.2 expected defects. At that plan’s own precision of 0.515 percentage points, joint allocation left **34.7% fewer**.
@@ -38,14 +49,21 @@ I led the design for a post-training program with more than 300 domain specialis
 
 The [158 checks](reproduce/results.md) use the reference batch in [Section 6](manuscript/large-scale-domain-expert-feedback-governance-and-adaptive-review.md#6-results-on-a-reference-batch) and its sensitivity analysis. The partner’s identity and production records are covered by a nondisclosure agreement.
 
-[Derivations](docs/derivations.md) · [Route diagram](assets/route.webp) · [Literature](docs/literature.md)
+<details>
+<summary>Proofs and related work</summary>
+
+- [Derivations](docs/derivations.md)
+- [Literature](docs/literature.md)
+- [Bibliography · 154 sources](docs/bibliography.md)
+
+</details>
 
 ## Citation
 
-Letao (Theodore) Ouyang, *Large-Scale Domain Expert Feedback Governance and Adaptive Review* (Duke University, 2026), <https://www.theodoreoy.com/experience/large-scale-domain-expert-feedback-governance-and-adaptive-review/>.
+Letao (Theodore) Ouyang, [*Large-Scale Domain Expert Feedback Governance and Adaptive Review*](https://www.theodoreoy.com/experience/large-scale-domain-expert-feedback-governance-and-adaptive-review/) (Duke University, 2026).
 
-[CITATION.cff](CITATION.cff) · [Bibliography · 154 sources](docs/bibliography.md)
+See [CITATION.cff](CITATION.cff).
 
-[theodore.oy2025@gmail.com](mailto:theodore.oy2025@gmail.com) · [10@alumni.duke.edu](mailto:10@alumni.duke.edu)
+<p align="center"><sub><a href="mailto:theodore.oy2025@gmail.com">theodore.oy2025@gmail.com</a> · <a href="mailto:10@alumni.duke.edu">10@alumni.duke.edu</a></sub></p>
 
 © Letao (Theodore) Ouyang. All rights reserved.
