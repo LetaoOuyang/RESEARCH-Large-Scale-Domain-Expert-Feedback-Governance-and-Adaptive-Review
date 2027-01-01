@@ -4,21 +4,21 @@
 <style>
   text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums }
   .serif { font-family: Georgia, "Times New Roman", serif }
-  .sheet { fill: #f8f9fa }
-  .ink { fill: #33343b; color: #33343b }
+  .sheet { fill: #fbfaf7 }
+  .ink { fill: #2b303a; color: #2b303a }
   .slate { fill: #48547c; color: #48547c }
-  .quiet { fill: #566177; color: #566177 }
-  .blue { fill: #749dd0; color: #749dd0 }
-  .soft { fill: #cfe7f8; color: #cfe7f8 }
+  .quiet { fill: #53627a; color: #53627a }
+  .blue { fill: #718bad; color: #718bad }
+  .soft { fill: #d8e4ed; color: #d8e4ed }
   .gray { fill: #aaa59f; color: #aaa59f }
-  .rail { fill: #d6deea; color: #d6deea }
-  .pale { fill: #e6edf6; color: #e6edf6 }
+  .rail { fill: #d6dae0; color: #d6dae0 }
+  .pale { fill: #eceff3; color: #eceff3 }
   @media (prefers-color-scheme: dark) {
     .sheet { fill: #171c26 }
     .ink { fill: #f2f5fa; color: #f2f5fa }
-    .slate { fill: #cfe7f8; color: #cfe7f8 }
+    .slate { fill: #d8e4ed; color: #d8e4ed }
     .quiet { fill: #b2bed2; color: #b2bed2 }
-    .blue { fill: #749dd0; color: #749dd0 }
+    .blue { fill: #718bad; color: #718bad }
     .soft { fill: #48547c; color: #48547c }
     .rail { fill: #3c465b; color: #3c465b }
     .pale { fill: #293247; color: #293247 }
