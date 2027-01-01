@@ -10,7 +10,15 @@ On a reference batch of 10,000 submissions, my joint allocation of audits and ex
 
 The reduction ranges from **19% to 67%** across the [tested combinations](reproduce/results.md#ranges-over-the-20-envelope-summary-and-section-6) of eight inputs varied independently by up to 20% each.
 
-<p><a name="research-map"></a><a href="docs/research-route.md" title="Follow the complete argument"><img src="assets/readme/research-map.svg" alt="Where should the next review go? The queue showed 19.60% defects in a batch with a 7.10% defect rate. Estimate quality from randomized audits. Reversing the error ranking raised variance 199.7% over uniform sampling. Mix uniform sampling into the audit plan. A reference audit can detect a defect and also correct it. Allocate audits and repairs together. Joint allocation cut expected delivery defects from 320.9 to 197.1 against risk-first routing." width="100%" height="536" align="top"></a></p>
+<p><a name="research-map"></a><a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=expert-feedback" title="Explore this study in the Research Atlas"><img src="assets/readme/research-map.svg" alt="Where should the next review go? The queue showed 19.60% defects in a batch with a 7.10% defect rate. Estimate quality from randomized audits. Reversing the error ranking raised variance 199.7% over uniform sampling. Mix uniform sampling into the audit plan. A reference audit can detect a defect and also correct it. Allocate audits and repairs together. Joint allocation cut expected delivery defects from 320.9 to 197.1 against risk-first routing." width="100%" height="536" align="top"></a><br>
+<a href="https://theodore-ouyang-research-atlas.jiligualapiqiu.chatgpt.site/?study=expert-feedback&amp;step=R4#path" title="Trace the decision in the interactive atlas"><img src="assets/readme/atlas.svg" alt="Explore the interactive atlas · Audit design" width="100%" height="66" align="top"></a></p>
+
+<details>
+<summary>What if the pilot gets the ranking backwards?</summary>
+
+In my audit example, reversing the estimated ranking of residual uncertainty pushed variance **199.7% above uniform sampling**. I mixed uniform sampling back into the audit plan. At the same budget, the resulting bound limits excess variance to **50.3%** even if every estimate is wrong.
+
+</details>
 
 <details>
 <summary>Full research map · 35 steps and 35 connections</summary>
